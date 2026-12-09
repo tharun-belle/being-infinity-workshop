@@ -24,3 +24,20 @@
     background-color: bisque;
     cursor: pointer;
 }
+body{
+    margin: 0px;
+}
+
+#navbar{
+    border-style:solid;
+    padding:5px;
+    text-align:center;
+    background-color: bisque;
+    margin-bottom:40px;
+}
+#navbar a{
+    margin-right:10px;
+    padding:10px;
+    text-decoration: none;
+
+}
